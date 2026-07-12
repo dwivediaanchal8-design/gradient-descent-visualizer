@@ -141,49 +141,6 @@ The algorithm converges toward the minimum of the function.
 
 ---
 
-## 🧠 Key Concepts Covered
-
-### Calculus
-
-* Functions
-* Derivatives
-* Slopes
-
-### Machine Learning
-
-* Gradient Descent
-* Optimization
-* Learning Rate
-* Convergence
-
-### Python
-
-* Functions
-* Lists
-* Loops
-* Modular Programming
-
-### Visualization
-
-* Matplotlib
-* Graph Plotting
-* Animation
-
----
-
-## 🔍 Future Improvements
-
-Potential enhancements:
-
-* Multiple optimization algorithms
-* Momentum Gradient Descent
-* Stochastic Gradient Descent (SGD)
-* Adam Optimizer
-* 3D Surface Visualization
-* Multi-variable Gradient Descent
-* Interactive User Controls
-
----
 
 ## 🚀 Installation
 
